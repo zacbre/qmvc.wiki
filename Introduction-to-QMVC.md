@@ -8,4 +8,4 @@ You're probably here because you are looking to start using QMVC. Here's a few t
 
 With these things in mind, let's get started by checking out how you can configure QMVC.
 
-Next Page: QMVC Configuration
+Next Page: [QMVC Configuration](https://github.com/ThrDev/qmvc/wiki/QMVC-Configuration)

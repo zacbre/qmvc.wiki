@@ -115,4 +115,4 @@ $router->Connect('/submit', array('controller' => 'index', 'action' => 'submit')
 
 These are routes. These will be covered in the next section.  
 
-Next Page: (Creating Routes)[https://github.com/ThrDev/qmvc/wiki/Creating-Routes]
+Next Page: [Creating Routes](https://github.com/ThrDev/qmvc/wiki/Creating-Routes)

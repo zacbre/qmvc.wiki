@@ -7,4 +7,4 @@ $this->view("contact");
 
 This will load contact.view.php from your controller's view folder.
 
-Next Page: [What are layouts and how do I utilize them?](#)
+Next Page: [What are layouts and how do I utilize them?](https://github.com/ThrDev/qmvc/wiki/What-are-layouts-and-how-do-I-utilize-them%3F)

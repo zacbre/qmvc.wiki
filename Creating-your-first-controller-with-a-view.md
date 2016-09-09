@@ -57,7 +57,7 @@ For now, we'll just put this in our layout:
 ?>
 <html>
 <body>
-<?php echo $this->get("content"); ?>
+<?php $this->get("content"); ?>
 </body>
 </html>
 ```

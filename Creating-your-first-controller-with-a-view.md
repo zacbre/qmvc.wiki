@@ -45,7 +45,8 @@ class ContactController extends Controller {
 ```
 <?php
 // views/ContactController/index.view.php
-echo $title;
+?>
+<p><?php echo $title; ?></p>
 ```
 However, this won't do anything until we define a layout.  
 For now, we'll just put this in our layout:
@@ -53,7 +54,12 @@ For now, we'll just put this in our layout:
 ```
 <?php 
 // layouts/default.layout.php
-echo $this->get("content");
+?>
+<html>
+<body>
+<?php echo $this->get("content"); ?>
+</body>
+</html>
 ```
 
 Now, if you load "http://YOURSITE.com/contact" in your web-browser, you should see the following:

@@ -10,9 +10,9 @@ Welcome to the QMVC wiki!
 
 ### Controllers
 
-- Creating your first controller with a view  
-- Creating a viewless controller  
-- Forcing a controller to use a specific view  
+- [Creating your first controller with a view](https://github.com/ThrDev/qmvc/wiki/Creating-your-first-controller-with-a-view)  
+- [Creating a viewless controller](https://github.com/ThrDev/qmvc/wiki/Creating-a-viewless-controller)  
+- [Forcing a controller to use a specific view](https://github.com/ThrDev/qmvc/wiki/Forcing-a-controller-to-use-a-specific-view)  
 
 ***
 

@@ -71,4 +71,4 @@ Contact Us
 Congratulations! You just made your first view!  
 Next, we'll discuss how you can create a viewless controller (a controller without a view).  
 
-Next Page: [Creating a viewless controller](#)
+Next Page: [Creating a viewless controller](https://github.com/ThrDev/qmvc/wiki/Creating-a-viewless-controller)

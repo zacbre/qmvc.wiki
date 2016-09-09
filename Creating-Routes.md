@@ -81,4 +81,4 @@ This will change in the future, but for now, it's the main basis of defining you
 
 Next, we'll move on sections and discuss how you can create your first controller.
 
-Next Page: [Creating your first controller with a view](#)
+Next Page: [Creating your first controller with a view](https://github.com/ThrDev/qmvc/wiki/Creating-your-first-controller-with-a-view)

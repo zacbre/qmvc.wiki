@@ -4,7 +4,7 @@ Welcome to the QMVC wiki!
 
 - [Introduction to QMVC](https://github.com/ThrDev/qmvc/wiki/Introduction-to-QMVC)  
 - [QMVC Configuration](https://github.com/ThrDev/qmvc/wiki/QMVC-Configuration)  
-- Creating Routes  
+- [Creating Routes](https://github.com/ThrDev/qmvc/wiki/Creating-Routes)  
 
 ***
 

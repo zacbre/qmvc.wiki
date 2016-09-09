@@ -18,7 +18,7 @@ Welcome to the QMVC wiki!
 
 ### Layouts
 
-- What are layouts and how do I utilize them?  
+- [What are layouts and how do I utilize them?](https://github.com/ThrDev/qmvc/wiki/What-are-layouts-and-how-do-I-utilize-them%3F)  
 - Force your controller to use a layout  
 
 ***

@@ -113,4 +113,6 @@ $router->Connect("/404", array("controller" => "notfound", "error_page" => "404"
 $router->Connect('/submit', array('controller' => 'index', 'action' => 'submit'));
 ```
 
-These are routes. These will be covered in the next section.
+These are routes. These will be covered in the next section.  
+
+Next Page: (Creating Routes)[https://github.com/ThrDev/qmvc/wiki/Creating-Routes]

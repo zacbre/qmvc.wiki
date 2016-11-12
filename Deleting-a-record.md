@@ -8,4 +8,4 @@ $this->users->delete(array('conditions' => array(
 )));
 ```
 
-Next: [Using raw queries](#)
+Next: [Using raw queries](https://github.com/ThrDev/qmvc/wiki/Using-raw-queries)

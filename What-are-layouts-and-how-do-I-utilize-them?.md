@@ -19,4 +19,4 @@ For starters, let's create a default.layout.php file in your layouts folder.
 
 The function, get({string}) will load the content from your view straight into the area where you placed it. Again, this makes it easier to re-use outer page wrappers.
 
-Next Page: [Force your controller to use a layout](#)
+Next Page: [Force your controller to use a layout](https://github.com/ThrDev/qmvc/wiki/Force-your-controller-to-use-a-layout)

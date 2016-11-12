@@ -19,7 +19,7 @@ Welcome to the QMVC wiki! This wiki is currently in progress. Please post any qu
 ### Layouts
 
 - [What are layouts and how do I utilize them?](https://github.com/ThrDev/qmvc/wiki/What-are-layouts-and-how-do-I-utilize-them%3F)  
-- Force your controller to use a layout  
+-  [Force your controller to use a layout](https://github.com/ThrDev/qmvc/wiki/Force-your-controller-to-use-a-layout)
 
 ***
 

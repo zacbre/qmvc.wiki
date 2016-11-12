@@ -37,4 +37,4 @@ $this->users->save(array(
 ));
 ```
 
-Next: [Deleting a record](#)
+Next: [Deleting a record](https://github.com/ThrDev/qmvc/wiki/Deleting-a-record)

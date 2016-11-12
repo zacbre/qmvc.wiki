@@ -48,4 +48,4 @@ public function __onload() {
 
 I would personally add this to the __onload function, although you can utilize it anywhere within a controller.
 
-Next: [Querying a table](#)
+Next: [Querying a table](https://github.com/ThrDev/qmvc/wiki/Querying-a-table)

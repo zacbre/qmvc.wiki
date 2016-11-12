@@ -9,4 +9,4 @@ $this->setview(false);
 ```
 This will stop the view from rendering. You can then echo any content out within your controller, for example, a json formatted string.
 
-Next Page: [Forcing a controller to use a specific view](#)
+Next Page: [Forcing a controller to use a specific view](https://github.com/ThrDev/qmvc/wiki/Forcing-a-controller-to-use-a-specific-view)

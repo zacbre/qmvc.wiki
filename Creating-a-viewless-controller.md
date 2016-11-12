@@ -5,7 +5,7 @@ This can be done very simply.
 If your entire controller is dedicated to an API endpoint, you can declare the following in the __onload function, otherwise you can place this within your action function:
 
 ```
-$this->view(false);
+$this->setview(false);
 ```
 This will stop the view from rendering. You can then echo any content out within your controller, for example, a json formatted string.
 

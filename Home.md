@@ -1,4 +1,4 @@
-Welcome to the QMVC wiki!
+Welcome to the QMVC wiki! This wiki is currently in progress. Please post any questions under the issues section.
 
 ### Getting Started
 

@@ -2,7 +2,7 @@ This is also a simple configuration. If you followed the "viewless controller" p
 
 For example:
 ```
-$this->view("contact");
+$this->setview("contact");
 ```
 
 This will load contact.view.php from your controller's view folder.

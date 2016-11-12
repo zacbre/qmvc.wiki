@@ -34,9 +34,9 @@ Welcome to the QMVC wiki! This wiki is currently in progress. Please post any qu
 
 - [Introduction to Models in QMVC](https://github.com/ThrDev/qmvc/wiki/Introduction-to-Models-in-QMVC)
 - [Querying a table](https://github.com/ThrDev/qmvc/wiki/Querying-a-table)
-- [Saving your data](#)
-- Deleting a record  
-- Using raw queries  
+- [Saving your data](https://github.com/ThrDev/qmvc/wiki/Saving-your-data)
+- [Deleting a record](#)
+- [Using raw queries](#)
 
 ***
 

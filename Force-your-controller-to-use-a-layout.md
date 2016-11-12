@@ -5,4 +5,4 @@ To force your controller to use a layout, you can specify the following:
 $this->setlayout('mylayout');
 ```
 
-Next: [What are elements?](#)
+Next: [What are elements?](https://github.com/ThrDev/qmvc/wiki/What-are-elements%3F)

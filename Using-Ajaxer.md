@@ -24,12 +24,16 @@ First, let's create a function in our example controller.
 ```
 // controller/index.controller.php
 ...
+public function __onload() {
+     $this->uses(array('ajaxer'));
+}
+...
 public function login() {
 
 }
 ```
 
-Second, we are going to put a form in our view.
+$this->uses(...) allows you to dynamically load a module into a controller. Second, we are going to put a form in our view.
 
 ```
 // views/login.view.php

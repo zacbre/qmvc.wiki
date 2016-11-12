@@ -11,8 +11,8 @@ Let's discuss some built-in functions in a controller:
 * set({string|array}, {optional string}) - This will set a variable to be accessed by a view.
 * get({string}) - This will grab content for a view. Used in layouts. We'll cover layouts later on.
 * getURL({string}) - Gets an absolute URL based on the relative URL that was passed in.
-* layout({string}) - Sets the layout for the action.
-* view({string}) - Sets the view for the action. View names are automatically assumed unless specified.
+* setlayout({string}) - Sets the layout for the action.
+* setview({string}) - Sets the view for the action. View names are automatically assumed unless specified.
 * redirect({string}) - Redirects a visitor to a URL.
 * fetch({string}) - Fetches an element.
 --- Optional (if using the auth module)

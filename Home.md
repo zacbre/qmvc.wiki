@@ -25,8 +25,7 @@ Welcome to the QMVC wiki! This wiki is currently in progress. Please post any qu
 
 ### Elements
 
-- What are elements?
-- Pulling elements into a layout or a view  
+- [What are elements?](https://github.com/ThrDev/qmvc/wiki/What-are-elements%3F)
 - Appending dynamic content to an element  
 
 ***

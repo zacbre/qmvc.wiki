@@ -26,7 +26,7 @@ Welcome to the QMVC wiki! This wiki is currently in progress. Please post any qu
 ### Elements
 
 - [What are elements?](https://github.com/ThrDev/qmvc/wiki/What-are-elements%3F)
-- Appending dynamic content to an element  
+- [Appending dynamic content to an element](https://github.com/ThrDev/qmvc/wiki/Appending-dynamic-content-to-an-element)
 
 ***
 

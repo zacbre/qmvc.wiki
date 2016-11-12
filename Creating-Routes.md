@@ -1,4 +1,5 @@
-****Note, as of the latest update, QMVC automatically recognizes URLs for dynamically created functions in the root controller.
+**Note, as of the latest update, QMVC automatically recognizes URLs for dynamically created functions in the root controller.**
+
 Creating routes in QMVC is easy.  
   
 In the example config.inc.php file, you should see the following:  

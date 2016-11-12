@@ -36,15 +36,15 @@ Welcome to the QMVC wiki! This wiki is currently in progress. Please post any qu
 - [Querying a table](https://github.com/ThrDev/qmvc/wiki/Querying-a-table)
 - [Saving your data](https://github.com/ThrDev/qmvc/wiki/Saving-your-data)
 - [Deleting a record](https://github.com/ThrDev/qmvc/wiki/Deleting-a-record)
-- [Using raw queries](#)
+- [Using raw queries](https://github.com/ThrDev/qmvc/wiki/Using-raw-queries)
 
 ***
 
 ### Modules
 
-- Using Ajaxer  
-- Using Forms  
-- Using Recaptcha  
+- [Using Ajaxer](#)
+- [Using Forms](#)
+- [Using Recaptcha](#)
 - Creating your own Module  
 
 ***

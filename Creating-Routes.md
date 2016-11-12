@@ -1,5 +1,3 @@
-**Note, as of the latest update, QMVC automatically recognizes URLs for dynamically created functions in the root controller.**
-
 Creating routes in QMVC is easy.  
   
 In the example config.inc.php file, you should see the following:  
@@ -62,6 +60,8 @@ http://yoursite.com/admin/doview
 This will also run the doview function.  
 
 With the current codebase, "/" will not automatically assume actions. You will need to manually create each action. This will be changed in the future.
+
+**Note, as of the latest update, QMVC automatically assumes actions for the route "/".**
 
 ***
 

@@ -41,8 +41,8 @@ Welcome to the QMVC wiki! This wiki is currently in progress. Please post any qu
 ***
 
 ### Modules
-
-- [Using Ajaxer](#)
+- [What are Modules?](https://github.com/ThrDev/qmvc/wiki/What-are-Modules%3F)
+- [Using Ajaxer](https://github.com/ThrDev/qmvc/wiki/Using-Ajaxer)
 - [Using Forms](#)
 - [Using Recaptcha](#)
 - Creating your own Module  

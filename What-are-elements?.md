@@ -9,4 +9,4 @@ $this->fetch('elementname');
 
 Your element will automatically execute when the view/layout is loaded.
 
-Next: [Appending dynamic content to an element](#)
+Next: [Appending dynamic content to an element](https://github.com/ThrDev/qmvc/wiki/Appending-dynamic-content-to-an-element)

@@ -76,3 +76,5 @@ Now, you should be able to go to the form and test it out! Congratulations, you'
 Here's an example of what this would look like when it is styled out:
 
 [Example](https://shotr.io/g2zXwWmhi.mp4)
+
+Next: [Using Forms](#)

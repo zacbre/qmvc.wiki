@@ -64,4 +64,4 @@ When you run a find(...) query, your data can be accessed like the following:
 echo $output[0]->username;
 ```
 
-Next: [Saving your data](#)
+Next: [Saving your data](https://github.com/ThrDev/qmvc/wiki/Saving-your-data)

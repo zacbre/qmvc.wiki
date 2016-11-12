@@ -12,4 +12,4 @@ $this->append('elementname', 'Content');
 
 The difference between prepend and append is that prepend will apply content to the beginning of the element, whereas append will apply content at the end of an element.
 
-Next: [Introduction to Models in QMVC](#)
+Next: [Introduction to Models in QMVC](https://github.com/ThrDev/qmvc/wiki/Introduction-to-Models-in-QMVC)
